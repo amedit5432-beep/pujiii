@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Bucin</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background: linear-gradient(135deg, #ff758c, #ff7eb3);
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            text-align:center;
+            color:white;
+        }
+
+        .container{
+            padding:40px;
+        }
+
+        h1{
+            font-size:3rem;
+            margin-bottom:15px;
+        }
+
+        p{
+            font-size:1.2rem;
+            margin-bottom:25px;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 25px;
+            background:white;
+            color:#ff4f81;
+            text-decoration:none;
+            border-radius:30px;
+            font-weight:bold;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#ffe4ec;
+            transform:scale(1.05);
+        }
+
+        .heart{
+            font-size:50px;
+            animation: pulse 1s infinite;
+            margin-bottom:20px;
+        }
+
+        @keyframes pulse{
+            0%{transform:scale(1);}
+            50%{transform:scale(1.2);}
+            100%{transform:scale(1);}
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+
+        <h1>Hai Sayang PUJI LESTARI 💕</h1>
+
+        <p>
+            Selamat datang di website spesial yang dibuat khusus untuk kamu.
+        </p>
+
+        <a href="surat.html" class="btn">
+            Masuk Yuk ✨
+        </a>
+    </div>
+
+</body>
+</html>

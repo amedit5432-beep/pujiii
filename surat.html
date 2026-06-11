@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Surat Untuk Kamu ❤️</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    body{
+        background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+        min-height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        padding:20px;
+    }
+
+    .card{
+        background:white;
+        max-width:700px;
+        padding:40px;
+        border-radius:25px;
+        box-shadow:0 10px 30px rgba(0,0,0,0.2);
+        text-align:center;
+    }
+
+    h1{
+        color:#ff4d6d;
+        margin-bottom:20px;
+    }
+
+    #text{
+        font-size:18px;
+        color:#555;
+        line-height:1.8;
+        text-align:left;
+        min-height:250px;
+        white-space:pre-wrap;
+    }
+
+    .heart{
+        font-size:40px;
+        margin-bottom:15px;
+        animation:pulse 1s infinite;
+    }
+
+    @keyframes pulse{
+        0%{transform:scale(1);}
+        50%{transform:scale(1.2);}
+        100%{transform:scale(1);}
+    }
+</style>
+</head>
+<body>
+
+<div class="card">
+    <div class="heart">❤️</div>
+    <h1>Surat Untuk Kamu</h1>
+    <p id="text"></p>
+</div>
+
+<script>
+const surat = `Hai Sayang ❤️
+
+Aku cuma ingin bilang terima kasih karena sudah hadir dalam hidupku.
+
+Mungkin aku bukan orang yang sempurna, sering membuat kesalahan, dan kadang sulit dimengerti. Tapi percayalah, setiap hari aku selalu berusaha menjadi lebih baik untukmu.
+
+Terima kasih untuk semua tawa, perhatian, dan waktu yang sudah kamu berikan. Kehadiranmu membuat hari-hariku terasa lebih indah.
+
+Aku tidak tahu apa yang akan terjadi di masa depan, tapi aku berharap kita bisa terus berjalan bersama, saling mendukung, dan saling menguatkan.
+
+Tetaplah menjadi alasan aku tersenyum setiap hari.
+
+Aku sayang kamu. ❤️`;
+
+let i = 0;
+const speed = 40;
+const textElement = document.getElementById("text");
+
+function ketik() {
+    if(i < surat.length){
+        textElement.innerHTML += surat.charAt(i);
+        i++;
+        setTimeout(ketik, speed);
+    }
+}
+
+ketik();
+</script>
+
+</body>
+</html>
